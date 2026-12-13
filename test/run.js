@@ -105,6 +105,9 @@ const cases = [
   ['DeviceControl("O1","light flash")', 'config set device light flash RX1'],
   ['DeviceControl("I1","osd on")', 'config set device osd on TX1'],
   ['DeviceControl("O1","stream off")', 'config set device stream off RX1'],
+  // Hotplug reset: 1 = HDMI input, 2 = HDMI output.
+  ['DeviceControl("I1","hpdrst 1")', 'config set device hpdrst 1 TX1'],
+  ['DeviceControl("O1","hpdrst 2")', 'config set device hpdrst 2 RX1'],
   ['SystemControl("set reboot")', 'config set reboot'],
   ['SystemControl("get devicelist")', 'config get devicelist'],
   ['SystemControl("get device status ALL")', 'config get device status ALL'],

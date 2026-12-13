@@ -16,13 +16,13 @@ over TCP (default port 24) using the USPCBOX USP API (v1.07).
 
 Build tooling (not shipped to the processor): `PackageDriver.exe`, `Build.bat`.
 
-## Feature areas (v4.5)
+## Feature areas (v4.6)
 - **Multiview** – set layout on display, switch window source (original v1.4 functions).
 - **Matrix** – arm a source, then tap each destination to route it; also the
   original direct routes (one display, up to three) and named preset recall.
 - **Video Wall** – recall a wall layout, swap a source within a wall cell.
 - **Media Player** – apply / upload a playlist to displays.
-- **Device & System** – reboot, identify light, OSD, stream on/off; CBOX reboot and status queries; raw command passthrough.
+- **Device & System** – reboot, identify light, OSD, stream on/off, hotplug reset; CBOX reboot and status queries; raw command passthrough.
 - **CEC** – display power on/off and stored CEC payloads sent out of any TX/RX
   endpoint, to one device, up to three displays, or all displays.
 - **Two-way feedback** – command success/last response, active matrix/layout/wall
